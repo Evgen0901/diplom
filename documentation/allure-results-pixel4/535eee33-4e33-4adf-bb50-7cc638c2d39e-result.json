@@ -1,0 +1,92 @@
+{
+    "name": "Авторизация зарегистрированного пользователя",
+    "start": 1782159094282,
+    "stop": 1782159105197,
+    "stage": "finished",
+    "description": null,
+    "descriptionHtml": null,
+    "status": "broken",
+    "statusDetails": {
+        "message": "Class 'androidx.test.espresso.action.Tap$1' does not implement interface 'org.hamcrest.SelfDescribing' in call to 'void org.hamcrest.SelfDescribing.describeTo(org.hamcrest.Description)' (declaration of 'org.hamcrest.BaseDescription' appears in /data/app/ru.iteco.fmhandroid.test-mYKU_Tbj7941NObjdZF9Dw==/base.apk)",
+        "trace": "java.lang.IncompatibleClassChangeError: Class 'androidx.test.espresso.action.Tap$1' does not implement interface 'org.hamcrest.SelfDescribing' in call to 'void org.hamcrest.SelfDescribing.describeTo(org.hamcrest.Description)' (declaration of 'org.hamcrest.BaseDescription' appears in /data/app/ru.iteco.fmhandroid.test-mYKU_Tbj7941NObjdZF9Dw==/base.apk)\n\tat org.hamcrest.BaseDescription.appendDescriptionOf(BaseDescription.java:24)\n\tat org.hamcrest.StringDescription.toString(StringDescription.java:28)\n\tat org.hamcrest.BaseMatcher.toString(BaseMatcher.java:26)\n\tat androidx.test.espresso.action.GeneralClickAction.getDescription(GeneralClickAction.java:1)\n\tat androidx.test.espresso.ViewInteraction$1.call(ViewInteraction.java:3)\n\tat androidx.test.espresso.ViewInteraction$1.call(ViewInteraction.java:1)\n\tat java.util.concurrent.FutureTask.run(FutureTask.java:266)\n\tat android.os.Handler.handleCallback(Handler.java:883)\n\tat android.os.Handler.dispatchMessage(Handler.java:100)\n\tat android.os.Looper.loop(Looper.java:214)\n\tat android.app.ActivityThread.main(ActivityThread.java:7356)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)\n\tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)\n"
+    },
+    "steps": [
+        {
+            "name": "Проверка на отображение кнопки SIGN IN на странице авторизации",
+            "start": 1782159094469,
+            "stop": 1782159094469,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [
+            ],
+            "attachments": [
+            ],
+            "parameters": [
+            ]
+        },
+        {
+            "name": "Нажать на иконку пользователя в app bar",
+            "start": 1782159104722,
+            "stop": 1782159104722,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [
+            ],
+            "attachments": [
+            ],
+            "parameters": [
+            ]
+        }
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "535eee33-4e33-4adf-bb50-7cc638c2d39e",
+    "historyId": "b19e27baab8b038afc51706d8e354a99",
+    "fullName": "ru.iteco.fmhandroid.ui.test.AuthorizationTest.registeredUserAuthorization",
+    "labels": [
+        {
+            "name": "package",
+            "value": "ru.iteco.fmhandroid.ui.test"
+        },
+        {
+            "name": "testClass",
+            "value": "ru.iteco.fmhandroid.ui.test.AuthorizationTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "registeredUserAuthorization"
+        },
+        {
+            "name": "suite",
+            "value": "ru.iteco.fmhandroid.ui.test.AuthorizationTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(825)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "epic",
+            "value": "Страница авторизации «Authorization»"
+        }
+    ]
+}
